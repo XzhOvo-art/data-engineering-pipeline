@@ -1,0 +1,7 @@
+﻿pandas
+pyspark
+dbt-postgres
+streamlit
+sqlalchemy
+psycopg2-binary
+python-dotenv
